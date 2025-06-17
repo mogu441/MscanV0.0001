@@ -19,4 +19,11 @@
 
 [*]加ip默认开始扫描模式
 
+[*]实例：
+
+`python main_module.py ` > 默认进入菜鸟模式
+
+` python main_module.py 127.0.0.1 ` > 主机存活后开始扫描
+
+
 author:Mr·MoGu
