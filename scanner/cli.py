@@ -1,4 +1,7 @@
 import sys
+import time
+from state.global_state import globalState
+from scanner.Host_Live import ping_ip
 def display_banner():
     print("    ███╗   ███╗███████╗ ██████╗ █████╗ ███╗   ██╗███████╗██████╗       ██╗   ██╗ ██████╗    ██╗ ")
     print("    ████╗ ████║██╔════╝██╔════╝██╔══██╗████╗  ██║██╔════╝██╔══██╗      ██║   ██║██╔═████╗  ███║ ")
@@ -20,15 +23,21 @@ def main_menu(func):
                 break
         try:
             print("[*]target ip (%s)is setting" %(ip) )
-            
-            print("please choose the scanner mode!")
-            print("[*]1.常规扫描.(1-65535)")
-            print("[*]2.自定义扫描")
-            argvs = input("please enter:")
-            if (argvs == '1'):
-                print("[*]你选择了常规扫描")
-            if (argvs == '2'):
-                print("[*]你选择了自定义扫描")
+            globalState.set_ip(ip)
+            if(ping_ip(globalState.get_ip()==0)):
+                print("please choose the scanner mode!")
+                print("[*]1.全扫描.(1-65535)")
+                print("[*]2.自定义扫描")
+                argvs = input("please enter:")
+                if (argvs == '1'):
+                    print("[*]你选择了常规扫描")
+                    print("将在2s后开始")
+                    time.sleep(2)
+                    globalState.settask(0)
+                    break
+                if (argvs == '2'):
+                    print("[*]你选择了自定义扫描")
+                    print("[*]")
         except ValueError as e:
             print("[*]ERROR: %s" %(e))
             print("目标主机不存在")

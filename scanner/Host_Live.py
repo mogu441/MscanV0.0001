@@ -2,7 +2,7 @@ import sys
 import os
 import subprocess
 import platform
-def ping_ip(ip, timeout=1):
+def ping_ip(ip, timeout=0.1):
         if platform.system().lower()=="windows":
             cmd = f"ping -n 1 -w {timeout * 1000 } {ip}"
             with open(os.devnull, 'w') as devnull:
