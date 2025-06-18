@@ -27,9 +27,11 @@ class ScannerApps:
 
     #创建端口工作
     def get_ports(self):
-    #创建1024个端口放入队列
+        startport = globalState.getstartport()
+        endport = globalState.getendport()
+    #创建端口放入队列
         try:
-            for scan_ports in range(1,1024):
+            for scan_ports in range(int(startport), int(endport)):
                 #放入队列
                 globalState.put_que_manager_item(scan_ports)
         except queue.Full:

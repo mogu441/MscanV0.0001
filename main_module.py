@@ -46,6 +46,8 @@ def main():
             if ping_ip(ip) == 0:
                 print("[*]目标主机存活(即将开始扫描（5秒后）)")
                 #time.sleep(5)
+                globalState.setstartport(1)
+                globalState.setendport(1024)
                 TH_Manager.start_scan()
                 print_progress(ip)
             else:

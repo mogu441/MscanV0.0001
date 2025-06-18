@@ -8,6 +8,8 @@ class GlovakState:
         self.port_queue = queue.Queue()  # 用于存放扫描成功的端口
         self.ip = None
         self.task_done = None
+        self.endport = None
+        self.startport = None
     # 设置IP地址
     def set_ip(self, ip):
         self.ip = ip
@@ -39,7 +41,15 @@ class GlovakState:
             return self.port_queue.get(timeout=1)
         except queue.Empty:
             sys.exit()
- 
+    def setstartport(self, startport):
+        self.startport = startport
+    def setendport(self, endport):
+        self.endport = endport
+    def getstartport(self):
+        return self.startport
+    def getendport(self):
+        return self.endport
+
         
 # 创建全局状态实例
 globalState = GlovakState()
