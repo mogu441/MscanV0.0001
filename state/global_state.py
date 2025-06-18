@@ -35,18 +35,22 @@ class GlovakState:
     # 操作port_queue队列的方法
     def put_port(self, port):
         self.port_queue.put(port)
-
+    #获取端口队列
     def get_port(self):
         try:
             return self.port_queue.get(timeout=1)
         except queue.Empty:
             sys.exit()
+    #设置起始端口
     def setstartport(self, startport):
         self.startport = startport
+    #设置截至端口
     def setendport(self, endport):
         self.endport = endport
+    #获取起始端口
     def getstartport(self):
         return self.startport
+    #获取截至端口
     def getendport(self):
         return self.endport
 
