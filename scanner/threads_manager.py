@@ -1,5 +1,6 @@
 import threading
 import sys
+import time
 from scanner.port_scanner import ScannerApps
 from state.global_state import globalState
 class ThreadsManager:
@@ -14,7 +15,7 @@ class ThreadsManager:
         result_threa = threading.Thread(target=self.scanner.get_ports)                 
         result_threa.start()
         result_threa.join()
-
+        
     #启动扫描线程
         for i in range(200):    #启动200个线程    
             t=threading.Thread(target=self.scanner.port_scan,
@@ -22,6 +23,6 @@ class ThreadsManager:
             self.threads.append(t)
             t.start()
         for th in self.threads:
-                th.join()         
+                th.join()               
 TH_Manager = ThreadsManager()
         

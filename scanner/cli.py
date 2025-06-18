@@ -46,9 +46,9 @@ def main_menu(func):
 
                     if (argvs == '2'):
                         print("[*]你选择了自定义扫描")
-                        startport = input("[*]请输入起点端口")
+                        startport = input("[*]请输入起点端口:")
                         globalState.setstartport(startport)
-                        endport = input("[*]请输入截止端口")
+                        endport = input("[*]请输入截止端口:")
                         globalState.setendport(endport)
                         globalState.settask(0)
                         break

@@ -20,9 +20,13 @@ def print_progress(ip):
       while True:
         try:
             print("[*]*PORT[%s]open!"%(globalState.get_port()))
+                
         except queue.Empty:
             print("[*]DONE!!!(%s)" % (time.ctime()))
             break
+
+      
+        
 
 #程序运行入口
 def main():
@@ -44,7 +48,7 @@ def main():
                 sys.exit()
             print("[*]target:%s" %(ip))
             if ping_ip(ip) == 0:
-                print("[*]目标主机存活(即将开始扫描（5秒后）)")
+                print("[*]目标主机存活(即将开始扫描)")
                 #time.sleep(5)
                 globalState.setstartport(1)
                 globalState.setendport(1024)

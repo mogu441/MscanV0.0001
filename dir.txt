@@ -1,0 +1,20 @@
+#目录结构展示
+.
+|-- README.md
+|-- __pycache__/
+|   |-- Client_input.cpython-313.pyc
+|   `-- main_module.cpython-313.pyc
+|-- dir.txt
+|-- main_module.py
+|-- scanner/
+|   |-- Half_SYN_scan.py
+|   |-- Host_Live.py
+|   |-- __pycache__/
+|   |-- cli.py
+|   |-- port_scanner.py
+|   `-- threads_manager.py
+`-- state/
+    |-- __pycache__/
+    `-- global_state.py
+
+5 directories, 11 files
