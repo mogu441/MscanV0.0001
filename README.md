@@ -16,9 +16,6 @@
 
 ```
 - |-- README.md
-- |-- __pycache__/
-- |   |-- Client_input.cpython-313.pyc
-- |   -- main_module.cpython-313.pyc
 - |-- dir.txt
 - |-- main_module.py                  //主模块
 - |-- scanner/                       //主要功能实现目录
