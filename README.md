@@ -22,14 +22,14 @@
 - |-- main_module.py                  //主模块
 - |-- scanner/                       //主要功能实现目录
 - |   |-- Half_SYN_scan.py
-- |   |-- Host_Live.py              //检测主机是否存活
+- |   |-- Host_Live.py              //主机存活检测模块
 - |   |-- __pycache__/
-- |   |-- cli.py                    //菜单选择界面
-- |   |-- port_scanner.py          //端口扫描功能
-- |   -- threads_manager.py       //线程管理界面
+- |   |-- cli.py                    //菜单选择模块
+- |   |-- port_scanner.py          //端口扫描模块
+- |   -- threads_manager.py       //线程管理模块
 - -- state/
 -     |-- __pycache__/
--     -- global_state.py          //存放全局变量
+-     -- global_state.py          //全局变量存放模块
 ```
 ### 编写的语言
 
