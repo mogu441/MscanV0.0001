@@ -22,6 +22,7 @@
 [*]实例：
 
 `python main_module.py ` > 默认进入菜鸟模式
+[*]请根据自己情况扫描端口范围
 
 ` python main_module.py 127.0.0.1 ` > 主机存活后开始扫描
 
